@@ -376,11 +376,13 @@
      padding: 40px;
      border-radius: 20px;
  }
-.left-made-creators{
-    display: flex;
-    flex-direction: column;
-    gap: 13px;
-}
+
+ .left-made-creators {
+     display: flex;
+     flex-direction: column;
+     gap: 13px;
+ }
+
  .made-creators .left-made-creators #left-para {
      font-family: Exo, sans-serif;
      font-size: 16px;
@@ -422,4 +424,139 @@
      color: #7008e7;
      width: 25;
      height: 16px;
+ }
+
+ .white {
+     background-color: white;
+     text-align: center;
+ }
+
+ .white .rating h2 {
+     font-family: Exo, sans-serif;
+     font-size: 36px;
+     font-weight: 700;
+     line-height: 40px;
+     color: #333;
+ }
+
+ .white .rating h2 span {
+     font-family: Exo, sans-serif;
+     font-size: 36px;
+     font-weight: 700;
+     line-height: 40px;
+     color: #7f22fe;
+ }
+
+ .white .rating p {
+     font-family: Exo, sans-serif;
+     font-size: 20px;
+     font-weight: 400;
+     line-height: 28px;
+     color: #333;
+     margin-top: 16px;
+ }
+
+ .rating-body {
+     display: flex;
+     background: lightsalmon;
+     width: 100%;
+ }
+
+ .rating-body .rating-stars {
+     width: 32%;
+     /* background-color: darkcyan; */
+     border: 2px solid #E5E7EB;
+     border-radius: 20px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     /* justify-content: center; */
+ }
+
+ .stars {
+     color: yellow;
+     /* font-size: 5px; */
+     display: flex;
+     /* width: 20%; */
+ }
+
+ .stars svg {
+     width: 25px;
+     height: 20px;
+ }
+
+ .rating-body .rating-stars p {
+     font-family: Exo, sans-serif;
+     font-size: 60px;
+     font-weight: 700;
+     line-height: 60px;
+     color: #333;
+ }
+
+ .rating-body .rating-stars .last-para {
+     font-family: Exo, sans-serif;
+     font-size: 16px;
+     font-weight: 500;
+     line-height: 24px;
+     color: #333;
+ }
+ .range-all{
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+ .range{
+    display: flex;
+    gap: 15px;
+ }
+ .left-label{
+    font-family: Exo, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: #333;
+ }
+ .range-inner{
+    /* vertical-align: top; */
+    display: flex;
+    width: 215px;
+    height: 12px;
+    background-color: gray;
+    border: 1px solid transparent;
+    border-radius: 20px;
+ }
+ .range-outer{
+    height: 12px;
+    background-color: #F0B100;
+    border: 1px solid transparent;
+    border-radius: 20px;
+ }
+ .width-78{
+    width: 78%;
+ }
+ .width-15{
+    width: 15%;
+ }
+ .width-5{
+    width: 5%;
+ }
+ .width-1-5{
+    width: 1.5%;
+ }
+ .width-0-5{
+    width: 0.5%;
+ }
+ .right-label{
+    font-family: Exo, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: #333;
+ }
+ .recommend{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
  }
