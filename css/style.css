@@ -458,11 +458,9 @@
 
  .rating-body {
      display: flex;
-     /* background: lightsalmon; */
      width: 100%;
      margin-top: 73px;
      gap: 60px;
-     height: 1800px;
  }
 
  .rating-body .rating-stars {
@@ -473,8 +471,8 @@
      flex-direction: column;
      align-items: center;
      position: sticky;
+     top: 100px;
      height: 465px;
-     /* justify-content: center; */
  }
 
  .stars {
@@ -605,8 +603,35 @@
      display: flex;
      flex-direction: column;
      gap: 20px;
+     /* position: relative; */
      /* background-color: red; */
  }
+ .badge{
+position: absolute;
+right: 40px;
+top: 40px;
+padding: 4px;
+/* border: 1px solid transparent; */
+border-radius: 20px;
+color: #5D0EC0;
+background-color: #EDE9FE;
+font-family: Exo, sans-serif;
+font-size: 12px;
+font-weight: 600;
+line-height: 16px;
+color: #5d0ec0;
+}
+.badge2{
+    position: absolute;
+    right: 42px;
+    top: 70px;
+    font-family: Exo, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: #333;
+}
+
 
  .testonomial {
      display: flex;
@@ -627,6 +652,7 @@
      padding: 30px;
      border: 2px solid #E5E7EB;
      border-radius: 10px;
+     position: relative;
  }
 
  .left-comment-image {
