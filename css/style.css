@@ -91,6 +91,7 @@
      display: flex;
      gap: 80px;
      padding-top: 180px;
+     /* position: relative; */
  }
 
  .hero-img img {
@@ -101,9 +102,21 @@
      /* display: block; */
  }
 
- body {
-     height: 1000px;
- }
+.hero-badge{
+    position: absolute;
+    top: 45px;
+    left: 48px;
+    width: 89px;
+    background-color: #824AE9;
+    border-radius: 20px;
+    z-index: 1;
+    font-family: Exo, sans-serif;
+font-size: 14px;
+font-weight: 700;
+line-height: 20px;
+color: #fff;
+padding: 5px 15px;
+}
 
  .left-hero {
      width: 584px;
@@ -228,9 +241,7 @@
      color: black;
  }
 
- .btn:hover {
-     height: 80px;
- }
+
 
  .gray {
      background-color: #F7F5FF;
@@ -702,3 +713,326 @@ color: #333;
      color: #333;
      text-align: left;
  }
+ .load-more{
+    background-color: #8e51ff;
+    padding: 4px;
+    width: 220px;
+    height: 55px;
+    border: none;
+    border-radius: 3.40282e38px;
+    font-family: Exo, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: white;
+margin: auto;
+ }
+
+
+
+.related-div {
+    background-color: #F7F5FF;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.related-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.related-header p{
+    font-family: Exo, sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: 28px;
+color: #333;
+}
+
+.related-subtitle {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 1px;
+    color: #8E51FF;
+    margin-bottom: 12px;
+}
+
+.related-header h2 {
+    font-family: Helvetica, Exo, sans-serif;
+font-size: 30;
+font-weight: 700;
+line-height: 40px;
+color: #333;
+}
+
+.related-header h2 span {
+    font-family: Helvetica, Exo, sans-serif;
+    font-size: 30;
+    font-weight: 700;
+    line-height: 40px;
+    color: #8E51FF;
+}
+
+
+
+.related-cards {
+    display: flex;
+
+    gap: 25px;
+}
+
+.related-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.related-image {
+    height: 260px;
+    background-color: #F5F3FF;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.related-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.related-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #00B5A2;
+    color: white;
+    font-family: Exo, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.related-info {
+    padding: 25px;
+}
+
+.related-category {
+    font-family: Exo, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    color: #8E51FF;
+    margin-bottom: 10px;
+}
+
+.related-info h3 {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.related-description {
+    font-family: Exo, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #666;
+    min-height: 48px;
+    margin-bottom: 20px;
+}
+
+.related-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.related-price {
+    font-family: Exo, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 30px;
+    color: #333;
+}
+
+.related-cart {
+    background-color: #8E51FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 16px;
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+
+
+.site-footer {
+    background-color: #101828;
+    padding-top: 65px;
+    color: #FFFFFF;
+}
+
+.footer-content {
+    display: flex;
+    gap: 45px;
+    padding-bottom: 50px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-logo-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #8E51FF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo-icon i {
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.footer-logo span {
+    font-family: Exo, sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+
+.footer-about > p {
+    font-family: Exo, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 25px;
+    color: #BDB8CC;
+    max-width: 300px;
+    margin-bottom: 25px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-social a {
+    width: 38px;
+    height: 38px;
+    background-color: #302844;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    transition: background-color 0.3s ease;
+}
+
+
+
+.footer-links h3,
+.footer-contact h3 {
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #FFFFFF;
+    margin-bottom: 22px;
+}
+
+.footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links ul li a {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #BDB8CC;
+    transition: color 0.3s ease;
+}
+
+
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #BDB8CC;
+    margin-bottom: 17px;
+}
+
+.footer-contact p i {
+    color: #A684FF;
+    width: 18px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #393248;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    /* height: 200px */
+}
+
+.footer-bottom p {
+    font-family: Exo, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #A9A3B8;
+}
+
+.footer-bottom-images {
+    display: flex;
+    gap: 20px;
+}
+.footer-bottom-images img{
+    width: 65%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    height: 50px;
+}
+
+
+
+
+
